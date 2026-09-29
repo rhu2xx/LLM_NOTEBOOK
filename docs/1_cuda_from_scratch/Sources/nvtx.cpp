@@ -38,7 +38,7 @@ thrust::device_vector<float> init(int width, int height) {
     thrust::fill_n(d_prev.begin(), width, 90.0f);
     thrust::fill_n(d_prev.begin() + width * (height - 1), width, 90.0f);
     return d_prev;
-    
+
 }
 
 template <class ContainerT>
@@ -71,7 +71,7 @@ int main(){
             nvtx3::scoped_range r{"compute"};
             for (int compute_step = 0; compute_step < compute_steps; compute_step++)
             {
-                // Even though the simulate function is called asynchronously, `swap` will not fall into the data race. Because eveything is serialized in a single default stream.
+                // Even though the simulate function is called asynchronously, swap will not fall into a data race because everything is serialized in a single default stream.
                 simulate(width, height, d_prev, d_next);
                 d_prev.swap(d_next);
             }

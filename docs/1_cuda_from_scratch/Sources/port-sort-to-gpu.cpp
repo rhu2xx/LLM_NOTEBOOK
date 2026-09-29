@@ -6,7 +6,7 @@
 
 float median(thrust::universal_vector<float> vec)
 {
-    
+
     std::sort(vec.begin(), vec.end());
     return vec[vec.size() / 2];
 }

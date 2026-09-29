@@ -38,7 +38,7 @@ thrust::device_vector<float> init(int width, int height) {
     thrust::fill_n(d_prev.begin(), width, 90.0f);
     thrust::fill_n(d_prev.begin() + width * (height - 1), width, 90.0f);
     return d_prev;
-    
+
 }
 
 template <class ContainerT>
