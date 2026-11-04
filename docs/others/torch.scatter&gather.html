@@ -27,22 +27,22 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+  <link href="../../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="../../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=95c83b7e" />
   
   <!-- So that users can add custom icons -->
-  <script src="../../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="../../_static/documentation_options.js?v=9eb32ce0"></script>
     <script src="../../_static/doctools.js?v=9a2dae69"></script>
@@ -53,7 +53,7 @@
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../../_static/togglebutton.js?v=1ae7504c"></script>
+    <script src="../../_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script src="../../_static/design-tabs.js?v=f930bc37"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
@@ -61,28 +61,35 @@
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'docs/others/torch.scatter&gather';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="icon" href="https://github.com/rhu2xx/picx-images-hosting/raw/master/20251021/cat_eye.4xuxugatot.ico"/>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
     <link rel="next" title="Coroutine and thread" href="coroutine.html" />
-    <link rel="prev" title="Polymorphism" href="../3_basics_cplus/Polymorphism.html" />
+    <link rel="prev" title="可追溯、可复用的 SDLC 开发协作指南" href="../3_Agents/sdlc-human-agent-collaboration.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../_static/searchtools.js"></script>
+    <script src="../../_static/language_data.js"></script>
+    <script src="../../searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
+  
+  
+  
   
   <dialog id="pst-search-dialog">
     
@@ -108,7 +115,51 @@
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
     </header>
   
 
@@ -171,9 +222,13 @@
         </ul>
         <p aria-level="2" class="caption" role="heading"><span class="caption-text">Python Basics</span></p>
 <ul class="nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="../0_basics_python/pytorch.html">Pytorch Internals</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../0_basics_python/pytorch_basics.html">Pytorch Basics</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../0_basics_python/pytorch_internals.html">Pytorch internals</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../0_basics_python/NN_Fundamentals.html">PyTorch Neural-Network Fundamentals: Layer and DataLoader Internals</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../0_basics_python/NN_Model_Skeleton.html">Plain PyTorch Neural-Network Skeleton</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../0_basics_python/NN_Model_Adaptations.html">Adapting the Universal PyTorch Skeleton</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../0_basics_python/py_proj_design.html">Python Project Development Guidelines</a></li>
+
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">CUDA From Scratch</span></p>
 <ul class="nav bd-sidenav">
@@ -183,17 +238,16 @@
 <li class="toctree-l1"><a class="reference internal" href="../1_cuda_from_scratch/cuda_gdb.html">CUDA-gdb</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../1_cuda_from_scratch/program_tool.html">GPU Profile</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">LLM Cheatsheet</span></p>
-<ul class="nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="../2_LLM_cheatsheet/NN_Fundamentals.html">Neural Network Fundamentals</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../2_LLM_cheatsheet/Deep_dive_into_LLMs.html">Depp dive into LLMs</a></li>
-</ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">C++ Basics</span></p>
 <ul class="nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="../3_basics_cplus/class.html">Modern C++</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../3_basics_cplus/std_functions.html">Random Notes for Modern C++</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../3_basics_cplus/iterator.html">Pointers Vs Iterators</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../3_basics_cplus/Polymorphism.html">Polymorphism</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../2_basics_cplus/class.html">Modern C++</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../2_basics_cplus/std_functions.html">Random Notes for Modern C++</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../2_basics_cplus/iterator.html">Pointers Vs Iterators</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../2_basics_cplus/benchmark_template_c.html">CUTLASS-Style C++ Template Patterns for CUDA Benchmarking</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Agents</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../3_Agents/sdlc-human-agent-collaboration.html">可追溯、可复用的 SDLC 开发协作指南</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Others</span></p>
 <ul class="current nav bd-sidenav">
@@ -392,7 +446,7 @@
                 <h2> Contents </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#example-merge-the-kv-cache">Example: merge the kv cache</a></li>
 </ul>
             </nav>
@@ -449,16 +503,12 @@
 <span class="n">src</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">tensor</span><span class="p">([[</span><span class="mi">10</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">40</span><span class="p">],</span>
                     <span class="p">[</span><span class="mi">50</span><span class="p">,</span> <span class="mi">60</span><span class="p">,</span> <span class="mi">70</span><span class="p">,</span> <span class="mi">80</span><span class="p">]])</span>
 <span class="n">x</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="n">dtype</span> <span class="o">=</span> <span class="n">src</span><span class="o">.</span><span class="n">dtype</span><span class="p">)</span>
-<span class="n">out</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">scatter_reduce</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">dim</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="n">index</span><span class="p">,</span> <span class="n">src</span><span class="o">=</span><span class="n">src</span><span class="p">,</span> <span class="n">reduce</span><span class="o">=</span><span class="s1">&#39;sum&#39;</span><span class="p">)</span>
+<span class="n">out</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">scatter_reduce</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">dim</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="n">index</span><span class="p">,</span> <span class="n">src</span><span class="o">=</span><span class="n">src</span><span class="p">,</span> <span class="n">reduce</span><span class="o">=</span><span class="s1">'sum'</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">out</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/home/huhu/miniconda3/envs/llm_toy/lib/python3.12/site-packages/torch/cuda/__init__.py:58: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
-  import pynvml  # type: ignore[import]
-</pre></div>
-</div>
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>tensor([[ 10,  50,  40,   0],
         [  0,  50, 130,  80]])
 </pre></div>
@@ -529,20 +579,20 @@
 <span class="c1"># compute the per-group softmax over group_idx_per_A_val (grouped by group_idx_per_A_idx)</span>
 <span class="c1"># softmax: exp(i - max)/\sum exp(j-max)</span>
 <span class="c1">## get the maximum per group</span>
-<span class="n">group_max</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">full</span><span class="p">((</span><span class="n">bsz</span><span class="p">,</span> <span class="n">num_head</span><span class="p">,</span> <span class="n">B_len</span><span class="p">),</span> <span class="nb">float</span><span class="p">(</span><span class="s1">&#39;-inf&#39;</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="n">B</span><span class="o">.</span><span class="n">dtype</span><span class="p">,</span> <span class="n">device</span> <span class="o">=</span> <span class="n">B</span><span class="o">.</span><span class="n">device</span><span class="p">)</span>
-<span class="n">group_max</span><span class="o">.</span><span class="n">scatter_reduce_</span><span class="p">(</span><span class="n">dim</span> <span class="o">=</span> <span class="mi">2</span><span class="p">,</span> <span class="n">index</span> <span class="o">=</span> <span class="n">group_idx_per_A_idx</span><span class="p">,</span> <span class="n">src</span> <span class="o">=</span> <span class="n">group_idx_per_A_val</span><span class="p">,</span> <span class="n">reduce</span> <span class="o">=</span> <span class="s1">&#39;amax&#39;</span><span class="p">,</span> <span class="n">include_self</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> 
+<span class="n">group_max</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">full</span><span class="p">((</span><span class="n">bsz</span><span class="p">,</span> <span class="n">num_head</span><span class="p">,</span> <span class="n">B_len</span><span class="p">),</span> <span class="nb">float</span><span class="p">(</span><span class="s1">'-inf'</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="n">B</span><span class="o">.</span><span class="n">dtype</span><span class="p">,</span> <span class="n">device</span> <span class="o">=</span> <span class="n">B</span><span class="o">.</span><span class="n">device</span><span class="p">)</span>
+<span class="n">group_max</span><span class="o">.</span><span class="n">scatter_reduce_</span><span class="p">(</span><span class="n">dim</span> <span class="o">=</span> <span class="mi">2</span><span class="p">,</span> <span class="n">index</span> <span class="o">=</span> <span class="n">group_idx_per_A_idx</span><span class="p">,</span> <span class="n">src</span> <span class="o">=</span> <span class="n">group_idx_per_A_val</span><span class="p">,</span> <span class="n">reduce</span> <span class="o">=</span> <span class="s1">'amax'</span><span class="p">,</span> <span class="n">include_self</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> 
 
 <span class="c1">## compute the weight by softmax</span>
 <span class="n">weight_per_A</span> <span class="o">=</span> <span class="n">group_max</span><span class="o">.</span><span class="n">gather</span><span class="p">(</span><span class="n">index</span> <span class="o">=</span> <span class="n">group_idx_per_A_idx</span><span class="p">,</span> <span class="n">dim</span> <span class="o">=</span> <span class="mi">2</span><span class="p">)</span> <span class="c1"># [bsz, num_head, A_len]</span>
 <span class="n">weight_per_A</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="n">group_idx_per_A_val</span> <span class="o">-</span> <span class="n">weight_per_A</span><span class="p">)</span>
 
 <span class="n">weight_sum_per_group</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">zeros</span><span class="p">((</span><span class="n">bsz</span><span class="p">,</span> <span class="n">num_head</span><span class="p">,</span> <span class="n">B_len</span><span class="p">),</span><span class="n">dtype</span> <span class="o">=</span> <span class="n">weight_per_A</span><span class="o">.</span><span class="n">dtype</span><span class="p">)</span>
-<span class="n">weight_sum_per_group</span><span class="o">.</span><span class="n">scatter_reduce_</span><span class="p">(</span><span class="n">index</span> <span class="o">=</span> <span class="n">group_idx_per_A_idx</span><span class="p">,</span> <span class="n">src</span> <span class="o">=</span> <span class="n">weight_per_A</span><span class="p">,</span> <span class="n">reduce</span> <span class="o">=</span> <span class="s1">&#39;sum&#39;</span><span class="p">,</span> <span class="n">dim</span> <span class="o">=</span> <span class="mi">2</span> <span class="p">)</span>
+<span class="n">weight_sum_per_group</span><span class="o">.</span><span class="n">scatter_reduce_</span><span class="p">(</span><span class="n">index</span> <span class="o">=</span> <span class="n">group_idx_per_A_idx</span><span class="p">,</span> <span class="n">src</span> <span class="o">=</span> <span class="n">weight_per_A</span><span class="p">,</span> <span class="n">reduce</span> <span class="o">=</span> <span class="s1">'sum'</span><span class="p">,</span> <span class="n">dim</span> <span class="o">=</span> <span class="mi">2</span> <span class="p">)</span>
 
 <span class="n">weighted_A_per_group</span> <span class="o">=</span> <span class="n">weight_per_A</span><span class="o">.</span><span class="n">unsqueeze</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">expand</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="n">head_dim</span><span class="p">)</span> <span class="o">*</span> <span class="n">A</span> 
 
 <span class="n">weighted_sum_A_per_group</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">zeros</span><span class="p">((</span><span class="n">bsz</span><span class="p">,</span> <span class="n">num_head</span><span class="p">,</span><span class="n">B_len</span><span class="p">,</span> <span class="n">head_dim</span><span class="p">))</span>
-<span class="n">weighted_sum_A_per_group</span><span class="o">.</span><span class="n">scatter_reduce_</span><span class="p">(</span><span class="n">index</span> <span class="o">=</span> <span class="n">group_idx_per_A_idx</span><span class="o">.</span><span class="n">unsqueeze</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">expand</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="n">head_dim</span><span class="p">),</span> <span class="n">src</span> <span class="o">=</span> <span class="n">weighted_A_per_group</span><span class="p">,</span> <span class="n">dim</span> <span class="o">=</span> <span class="mi">2</span><span class="p">,</span> <span class="n">reduce</span> <span class="o">=</span> <span class="s1">&#39;sum&#39;</span> <span class="p">)</span>
+<span class="n">weighted_sum_A_per_group</span><span class="o">.</span><span class="n">scatter_reduce_</span><span class="p">(</span><span class="n">index</span> <span class="o">=</span> <span class="n">group_idx_per_A_idx</span><span class="o">.</span><span class="n">unsqueeze</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">expand</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="n">head_dim</span><span class="p">),</span> <span class="n">src</span> <span class="o">=</span> <span class="n">weighted_A_per_group</span><span class="p">,</span> <span class="n">dim</span> <span class="o">=</span> <span class="mi">2</span><span class="p">,</span> <span class="n">reduce</span> <span class="o">=</span> <span class="s1">'sum'</span> <span class="p">)</span>
 
 
 <span class="n">weighted_mean_A_per_group</span> <span class="o">=</span> <span class="n">weighted_sum_A_per_group</span> <span class="o">/</span> <span class="n">weight_sum_per_group</span><span class="o">.</span><span class="n">unsqueeze</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">expand</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="n">head_dim</span><span class="p">)</span><span class="o">.</span><span class="n">clamp_min</span><span class="p">(</span><span class="mf">1e-12</span><span class="p">)</span>
@@ -551,20 +601,20 @@
 <span class="n">count_per_group</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">zeros_like</span><span class="p">(</span><span class="n">group_max</span><span class="p">,</span> <span class="n">dtype</span> <span class="o">=</span> <span class="n">group_idx_per_A_idx</span><span class="o">.</span><span class="n">dtype</span><span class="p">)</span>
 <span class="n">ones</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">ones_like</span><span class="p">(</span><span class="n">group_idx_per_A_idx</span><span class="p">)</span>
 
-<span class="n">count_per_group</span><span class="o">.</span><span class="n">scatter_reduce_</span><span class="p">(</span><span class="n">index</span> <span class="o">=</span> <span class="n">group_idx_per_A_idx</span><span class="p">,</span> <span class="n">src</span> <span class="o">=</span> <span class="n">ones</span><span class="p">,</span> <span class="n">reduce</span> <span class="o">=</span> <span class="s1">&#39;sum&#39;</span><span class="p">,</span> <span class="n">dim</span> <span class="o">=</span> <span class="mi">2</span><span class="p">)</span>
+<span class="n">count_per_group</span><span class="o">.</span><span class="n">scatter_reduce_</span><span class="p">(</span><span class="n">index</span> <span class="o">=</span> <span class="n">group_idx_per_A_idx</span><span class="p">,</span> <span class="n">src</span> <span class="o">=</span> <span class="n">ones</span><span class="p">,</span> <span class="n">reduce</span> <span class="o">=</span> <span class="s1">'sum'</span><span class="p">,</span> <span class="n">dim</span> <span class="o">=</span> <span class="mi">2</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>tensor([[[ 3,  3,  6,  6,  2],
-         [10,  2,  3,  2,  3],
-         [ 5,  4,  6,  2,  3],
-         [ 5,  6,  7,  1,  1]],
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>tensor([[[ 1,  2,  5,  4,  8],
+         [ 3,  1, 11,  1,  4],
+         [ 0,  4,  8,  0,  8],
+         [ 5,  3,  7,  3,  2]],
 
-        [[ 6,  4,  3,  0,  7],
-         [ 5,  3,  5,  6,  1],
-         [ 2,  2,  7,  6,  3],
-         [ 5,  2,  6,  5,  2]]])
+        [[ 4,  1,  7,  4,  4],
+         [ 9,  3,  2,  1,  5],
+         [ 2,  7,  0,  8,  3],
+         [ 4,  6,  0,  3,  7]]])
 </pre></div>
 </div>
 </div>
@@ -603,12 +653,12 @@
                   
 <div class="prev-next-area">
     <a class="left-prev"
-       href="../3_basics_cplus/Polymorphism.html"
+       href="../3_Agents/sdlc-human-agent-collaboration.html"
        title="previous page">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">Polymorphism</p>
+        <p class="prev-next-title">可追溯、可复用的 SDLC 开发协作指南</p>
       </div>
     </a>
     <a class="right-next"
@@ -637,7 +687,7 @@
     <i class="fa-solid fa-list"></i> Contents
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
-    <ul class="visible nav section-nav flex-column">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#example-merge-the-kv-cache">Example: merge the kv cache</a></li>
 </ul>
   </nav></div>
@@ -687,8 +737,8 @@ By Ronnie
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
-<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>
