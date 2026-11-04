@@ -1,2 +1,5 @@
 # Jupyter Book / Sphinx
 _build/
+
+# uv virtual environment (the reproducible lockfile is committed instead)
+.venv/

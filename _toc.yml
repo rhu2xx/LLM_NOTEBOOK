@@ -7,6 +7,9 @@ parts:
       - file: docs/0_basics_python/pytorch
       - file: docs/0_basics_python/pytorch_basics
       - file: docs/0_basics_python/pytorch_internals
+      - file: docs/0_basics_python/NN_Fundamentals
+      - file: docs/0_basics_python/NN_Model_Skeleton
+      - file: docs/0_basics_python/NN_Model_Adaptations
 
   - caption: CUDA From Scratch
     chapters:
@@ -18,7 +21,6 @@ parts:
 
   - caption: LLM Cheatsheet
     chapters:
-      - file: docs/2_LLM_cheatsheet/NN_Fundamentals
       - file: docs/2_LLM_cheatsheet/Deep_dive_into_LLMs
 
   - caption: C++ Basics
