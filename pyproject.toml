@@ -5,10 +5,12 @@ description = "Learning notes and examples for large language models"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "ghp-import>=2.1.0",
     "jupyter-book==1.0.4.post1",
     "matplotlib>=3.11.2",
     "numpy>=2.5.4",
     "sphinx>=7.4.7",
+    "sphinxcontrib-mermaid>=2.1.1",
     "torch>=2.15.0",
 ]
 

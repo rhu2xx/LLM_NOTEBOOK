@@ -3,13 +3,12 @@ root: intro
 parts:
   - caption: Python Basics
     chapters:
-      - file: docs/0_basics_python/0_test
-      - file: docs/0_basics_python/pytorch
       - file: docs/0_basics_python/pytorch_basics
       - file: docs/0_basics_python/pytorch_internals
       - file: docs/0_basics_python/NN_Fundamentals
       - file: docs/0_basics_python/NN_Model_Skeleton
       - file: docs/0_basics_python/NN_Model_Adaptations
+      - file: docs/0_basics_python/py_proj_design
 
   - caption: CUDA From Scratch
     chapters:
@@ -19,15 +18,17 @@ parts:
       - file: docs/1_cuda_from_scratch/cuda_gdb
       - file: docs/1_cuda_from_scratch/program_tool
 
-  - caption: LLM Cheatsheet
-    chapters:
-      - file: docs/2_LLM_cheatsheet/Deep_dive_into_LLMs
-
   - caption: C++ Basics
     chapters:
-      - file: docs/3_basics_cplus/class
-      - file: docs/3_basics_cplus/std_functions
-      - file: docs/3_basics_cplus/iterator
+      - file: docs/2_basics_cplus/class
+      - file: docs/2_basics_cplus/std_functions
+      - file: docs/2_basics_cplus/iterator
+      - file: docs/2_basics_cplus/benchmark_template_c
+
+  - caption: Agents
+    chapters:
+      - file: docs/3_Agents/sdlc-human-agent-collaboration
+      - file: docs/3_Agents/UI_term
 
   - caption: Others
     chapters:

@@ -3,3 +3,21 @@ _build/
 
 # uv virtual environment (the reproducible lockfile is committed instead)
 .venv/
+
+# NVIDIA Nsight Systems
+*.nsys-rep
+*.qdrep
+*.nsys-rep.sqlite
+
+# NVIDIA Nsight Compute
+*.ncu-rep
+
+# CUDA compilation artifacts
+*.o
+*.cubin
+*.fatbin
+
+# Environment variables
+.env
+.env.*
+!.env.example
